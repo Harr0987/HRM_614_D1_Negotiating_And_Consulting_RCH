@@ -1,0 +1,2 @@
+# HRM_614_D1_Negotiating_And_Consulting
+Course Submissions
